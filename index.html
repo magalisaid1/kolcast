@@ -199,6 +199,7 @@ html[data-theme="dark"] .fila .ok { color: #4ade80; }
 /* Preguntas */
 .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; margin-top: 44px; align-items: start; }
 details { background: var(--suave); border-radius: 22px; }
+details:last-child:nth-child(odd) { grid-column: 1 / -1; }
 summary { list-style: none; cursor: pointer; padding: 21px 24px; font-weight: 500; font-size: 1.08rem; display: flex; justify-content: space-between; gap: 16px; align-items: center; }
 summary::-webkit-details-marker { display: none; }
 summary::after { content: "+"; font-size: 1.5rem; font-weight: 400; line-height: 1; transition: transform .2s var(--sale); }
@@ -309,7 +310,6 @@ details p { padding: 0 24px 22px; color: var(--gris); max-width: 40em; }
       <details><summary>¿Tengo que cambiar mi número?</summary><p>No. Usás tu número de WhatsApp Business y lo seguís usando en el celular como siempre.</p></details>
       <details><summary>¿Sirve si no sé de computación?</summary><p>Sí. Si sabés usar WhatsApp, sabés usar Kolcast. Te ayudamos a empezar.</p></details>
       <details><summary>¿Puedo mandar fotos o archivos?</summary><p>Sí, podés sumar una foto o un documento a tus mensajes.</p></details>
-      <details><summary>¿Me pueden bloquear?</summary><p>Los mensajes salen de a uno y Kolcast te avisa si ya le escribiste hoy a alguien. Lo mejor es escribirle a gente que te conoce.</p></details>
       <details><summary>¿Puedo armar grupos?</summary><p>Sí: clientes, invitados, los que hace rato no compran. A cada grupo le mandás su mensaje.</p></details>
       <details><summary>¿Cómo empiezo?</summary><p>Escribinos por WhatsApp y te damos tu acceso.</p></details>
     </div>
